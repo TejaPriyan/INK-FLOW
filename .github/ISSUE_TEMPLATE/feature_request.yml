@@ -1,0 +1,24 @@
+name: Feature Request
+description: Suggest a new drawing mode, brush medium, export format, or UI improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature idea
+      description: Describe the artistic mode, tool, or improvement you would like to see in InkFlow.
+    validations:
+      required: true
+
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Why is this useful?
+      description: What problem does it solve or what artistic look does it unlock?
+
+  - type: textarea
+    id: references
+    attributes:
+      label: Visual references or examples
+      description: Optional links, reference images, or algorithm ideas.

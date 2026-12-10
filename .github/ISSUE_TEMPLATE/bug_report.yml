@@ -1,0 +1,61 @@
+name: Bug Report
+description: Report a bug, rendering glitch, export issue, or freeze in InkFlow
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve InkFlow! Please share as much detail as possible so we can reproduce and fix the issue quickly.
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Drawing Mode / Area
+      options:
+        - Sketch Replay
+        - Artist Portrait
+        - Painter
+        - One-Line
+        - String Art
+        - Whiteboard
+        - Export (PNG / SVG / GIF / Video / PDF)
+        - UI / Stage / Shortcuts / Webcam
+        - Offline / PWA / Mobile
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear description of the bug or unexpected behaviour.
+      placeholder: When I selected Soft Pastel on a 4K portrait...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open InkFlow and select mode '...'
+        2. Choose preset or change slider '...'
+        3. Click '...'
+        4. Observe error or glitch
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Browser & OS
+      placeholder: e.g. Chrome 131 on Windows 11, Safari 18 on iOS 18
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots, console logs, or sample image notes
+      description: Optional screenshots or DevTools console errors (add `?debug` to the URL to inspect `window.__inkflow`).

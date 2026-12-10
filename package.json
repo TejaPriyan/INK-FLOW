@@ -1,0 +1,47 @@
+{
+  "name": "inkflow",
+  "version": "0.5.0",
+  "private": true,
+  "description": "Upload an image and watch it draw itself in six artistic modes (Sketch, Artist Portrait, Painter, One-Line, String Art, Whiteboard). 100% private in your browser.",
+  "type": "module",
+  "homepage": "https://tejapriyan.github.io/INK-FLOW/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TejaPriyan/INK-FLOW.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TejaPriyan/INK-FLOW/issues"
+  },
+  "author": "Teja Priyan",
+  "keywords": [
+    "canvas",
+    "drawing",
+    "sketch",
+    "portrait",
+    "cross-hatching",
+    "painter",
+    "impasto",
+    "watercolor",
+    "one-line",
+    "tsp",
+    "string-art",
+    "whiteboard",
+    "svg",
+    "gif",
+    "pwa",
+    "web-workers"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  },
+  "license": "MIT"
+}
