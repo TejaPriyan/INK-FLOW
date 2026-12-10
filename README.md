@@ -1,13 +1,14 @@
 # InkFlow
 
+[![Live on Vercel](https://img.shields.io/badge/Live-inkflowdraw.vercel.app-000000?logo=vercel&logoColor=white)](https://inkflowdraw.vercel.app/)
 [![Deploy to GitHub Pages](https://github.com/TejaPriyan/INK-FLOW/actions/workflows/deploy.yml/badge.svg)](https://github.com/TejaPriyan/INK-FLOW/actions/workflows/deploy.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Node.js](https://img.shields.io/badge/Node-%3E%3D18-brightgreen.svg)](https://nodejs.org/)
-[![PWA Offline Ready](https://img.shields.io/badge/PWA-Offline%20Ready-6b3fe0.svg)](https://tejapriyan.github.io/INK-FLOW/)
+[![PWA Offline Ready](https://img.shields.io/badge/PWA-Offline%20Ready-6b3fe0.svg)](https://inkflowdraw.vercel.app/)
 
 **Upload an image and watch it draw itself.** Six distinct artistic modes running 100% in your browser — nothing is uploaded, nothing is tracked, and after the first visit it works completely offline.
 
-👉 **Live App:** **[https://tejapriyan.github.io/INK-FLOW/](https://tejapriyan.github.io/INK-FLOW/)**
+👉 **Live App:** **[https://inkflowdraw.vercel.app](https://inkflowdraw.vercel.app/)** *(GitHub Pages mirror: [tejapriyan.github.io/INK-FLOW](https://tejapriyan.github.io/INK-FLOW/))*
 
 ![InkFlow drawing a portrait across modes](docs/demo.gif)
 

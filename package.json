@@ -4,7 +4,7 @@
   "private": true,
   "description": "Upload an image and watch it draw itself in six artistic modes (Sketch, Artist Portrait, Painter, One-Line, String Art, Whiteboard). 100% private in your browser.",
   "type": "module",
-  "homepage": "https://tejapriyan.github.io/INK-FLOW/",
+  "homepage": "https://inkflowdraw.vercel.app/",
   "repository": {
     "type": "git",
     "url": "https://github.com/TejaPriyan/INK-FLOW.git"

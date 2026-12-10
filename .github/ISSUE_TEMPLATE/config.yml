@@ -1,8 +1,11 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Live App (GitHub Pages)
-    url: https://tejapriyan.github.io/INK-FLOW/
+  - name: Live App (Vercel)
+    url: https://inkflowdraw.vercel.app/
     about: Try the latest live version of InkFlow in your browser.
+  - name: Live App Mirror (GitHub Pages)
+    url: https://tejapriyan.github.io/INK-FLOW/
+    about: GitHub Pages mirror of InkFlow.
   - name: Architecture & Contributing Guide
     url: https://github.com/TejaPriyan/INK-FLOW/blob/main/CONTRIBUTING.md
     about: Learn how InkFlow's modes, workers, and renderer work before opening a PR.
