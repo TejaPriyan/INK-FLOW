@@ -1,0 +1,24 @@
+# InkFlow
+
+> Client-side generative drawing studio and offline PWA by Teja Priyan: upload any photo and watch it draw itself in 6 artistic modes with zero server uploads.
+
+## Live URLs
+- [InkFlow Web App](https://inkflowdraw.vercel.app/)
+- [Source Code (GitHub)](https://github.com/TejaPriyan/INK-FLOW)
+
+## Drawing Modes
+1. **Sketch Replay** — contour & edge-guided pencil sketching
+2. **Artist Portrait** — cross-hatched fountain-pen tonal shading
+3. **Painter** — oil, impasto, and watercolor brushstroke simulation
+4. **One-Line** — single continuous TSP-optimized line art
+5. **String Art** — circular nail-and-thread computational art
+6. **Whiteboard** — clean marker-style doodle replay
+
+## Highlights
+- 100% private client-side execution via HTML5 Canvas & Web Workers
+- Interactive timeline scrubbing, speed control, original photo comparison, and theater mode
+- Exports finished art as PNG, vector SVG, and animated video/GIF
+- Installable offline-first Progressive Web App (PWA)
+
+## Author
+- Teja Priyan — [GitHub](https://github.com/TejaPriyan)
